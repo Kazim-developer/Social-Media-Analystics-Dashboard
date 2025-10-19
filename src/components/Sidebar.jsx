@@ -36,7 +36,7 @@ export default function Sidebar({
           className={isMobile ? "mobile" : ""}
           onClick={() => setIsOpen(false)}
         >
-          Analystics
+          Analytics
         </NavLink>
         <NavLink
           to="/posts"

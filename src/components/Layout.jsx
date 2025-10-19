@@ -29,7 +29,7 @@ export default function Layout() {
         <div className="navbar flex justify-between items-center gap-[1rem]">
           <h1>
             {location.pathname === "/"
-              ? "Social Media Analystics"
+              ? "Social Media Analytics"
               : location.pathname === "/analystics"
               ? "Analystics"
               : location.pathname === "/posts"

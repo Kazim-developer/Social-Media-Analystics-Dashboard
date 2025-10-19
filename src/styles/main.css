@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("/fonts/Satoshi-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Satoshi";
+  src: url("/fonts/Satoshi-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Satoshi";
+  src: url("/fonts/Satoshi-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Clash Display";
+  src: url("/fonts/ClashDisplay-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Clash Display";
+  src: url("/fonts/ClashDisplay-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Clash Display";
+  src: url("/fonts/ClashDisplay-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --heading-color: #1f2937;
+  --sidebar-color: #f4f4f4;
+  --sidebar-text: black;
+  --text-color: #555;
+  --active-links: #1281f1;
+  --bg-color: white;
+  --border-color: #eee;
+  --input-border: #ccc;
+}
+
+body {
+  background-color: var(--bg-color);
+}
+
+body,
+p,
+span {
+  font-family: "Satoshi", sans-serif;
+  font-size: clamp(1rem, calc(0.5vw + 0.75rem), 1.125rem);
+  color: var(--sidebar-text);
+}
+#dashboard-label {
+  color: #9a9a9a;
+}
+hr {
+  color: var(--border-color);
+}
+input {
+  border: 1px solid var(--input-border);
+  border-radius: 8px;
+  padding: 0.5em 1em;
+}
+h1 {
+  font-family: "Clash Display", sans-serif;
+  font-size: clamp(1.75rem, 2vw + 1rem, 2rem);
+  font-weight: 500;
+  letter-spacing: 1px;
+  line-height: 1.2;
+  color: var(--heading-color);
+}
+
+button {
+  font-family: "Satoshi", sans-serif;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 1px;
+  font-size: clamp(0.9rem, calc(0.4vw + 0.6rem), 1rem);
+  color: white;
+  background-color: var(--active-links);
+  border: none;
+  padding: 0.75em 1.5em;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+aside a {
+  padding: 1em;
+  border-radius: 10px;
+  color: var(--sidebar-text);
+}
+.sidebar-links a.active {
+  background-color: var(--active-links);
+  font-weight: 500;
+  color: white;
+}
+
+text {
+  fill: var(--heading-color);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th,
+td {
+  padding: 0.75em 1em;
+  border: 1px solid var(--border-color);
+  text-align: left;
+}
+th {
+  background-color: var(--sidebar-color);
+  color: var(--heading-color);
+}
+@media (max-width: 450px) {
+  table {
+    display: block;
+    overflow: auto;
+  }
+}
+@media (max-width: 452px) {
+  .pie-labels {
+    display: none;
+  }
+}
